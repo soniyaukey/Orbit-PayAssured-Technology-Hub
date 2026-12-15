@@ -167,6 +167,7 @@ Interactive request/response documentation is generated at `/docs`.
 ## Screenshots
 
 The `screenshots/` directory contains the dashboard, asset inventory and detail, and subscription inventory and detail views.
+![image alt](https://github.com/soniyaukey/Orbit-PayAssured-Technology-Hub/blob/73a34ebcde092bd61496a6660add9c221b2ccf7c/Screenshot%202026-12-15%20091520.png)
 
 ## Limitations
 
