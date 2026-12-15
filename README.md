@@ -177,3 +177,9 @@ The `screenshots/` directory contains the dashboard, asset inventory and detail,
 - Authentication, authorization, payment processing, and background reminder delivery are not implemented; this is an internal-assignment demo.
 - SQLAlchemy creates tables at application startup for easy local setup. For production, use reviewed/versioned migrations, a managed secret store, and a production-grade ASGI deployment.
 - Asset assignment changes are represented by the current employee/status only; an assignment audit-history table is not included.
+
+## Deployed link
+The project (Orbit — PayAssured Technology Hub) is deployed and running:
+
+App URL: https://5173-ifdgrfvl30wzyqjuzoykk-7741bd04e45bfc55.preview.raccoonai.tech
+API / Swagger Docs: https://8000-ifdgrfvl30wzyqjuzoykk-7741bd04e45bfc55.preview.raccoonai.tech/docs
